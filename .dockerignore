@@ -1,1 +1,31 @@
+### Version Control ###
+.git
+.gitignore
+
+### Environment & Secrets ###
 .env
+
+### Python ###
+# Virtual environments
+.venv
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Static analysis & linting caches
+.mypy_cache/
+.ruff_cache/
+
+# Project metadata & build configuration
+pyproject.toml
+
+### Containers & Orchestration ###
+.dockerignore
+Dockerfile
+docker-compose*.yml
+podman-compose*.yml
+
+### Documentation ###
+README.md
+
